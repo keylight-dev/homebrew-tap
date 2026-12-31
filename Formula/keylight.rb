@@ -8,6 +8,13 @@ class Keylight < Formula
     strategy :github_latest
   end
 
+  bottle do
+    root_url "https://github.com/keylight-dev/homebrew-tap/releases/download/keylight-0.2.5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "39b847fb691c20584f138cea5dcca35f7f16fb775d91fec613f7c69c0caae611"
+    sha256 cellar: :any_skip_relocation, sequoia:      "69fa5789ae9e25798a973abf1182504a6a0facd591099d14e2be7f6e3a5968a1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "73483c72427cf222ff947b6e560d098a7df15e157ad2d35da40a0b18167c8e3e"
+  end
+
   # Prebuilt binaries where they are published, source builds everywhere else.
   # The crate is `keylight-cli`; the binary it installs is `keylight`.
   on_macos do
