@@ -8,36 +8,29 @@ class Keylight < Formula
     strategy :github_latest
   end
 
-  bottle do
-    root_url "https://github.com/keylight-dev/homebrew-tap/releases/download/keylight-0.2.5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "39b847fb691c20584f138cea5dcca35f7f16fb775d91fec613f7c69c0caae611"
-    sha256 cellar: :any_skip_relocation, sequoia:      "69fa5789ae9e25798a973abf1182504a6a0facd591099d14e2be7f6e3a5968a1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "73483c72427cf222ff947b6e560d098a7df15e157ad2d35da40a0b18167c8e3e"
-  end
-
   # Prebuilt binaries where they are published, source builds everywhere else.
   # The crate is `keylight-cli`; the binary it installs is `keylight`.
   on_macos do
     on_arm do
-      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.5/keylight-aarch64-apple-darwin"
-      sha256 "6e32f1f61f9993d7bbd7c4deabe03e1499cbecd9b2bb7f41e2f6e22c44f03976"
+      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.6/keylight-aarch64-apple-darwin"
+      sha256 "672c98b5fb632335b931c2a81ef6a9b23245fe45dc91e24826180a481f41fb0b"
     end
 
     on_intel do
-      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.5/keylight-x86_64-apple-darwin"
-      sha256 "caf446973db572a6428d7b60ca8aeb16cc5ddbe8c80981c652501ffd06958124"
+      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.6/keylight-x86_64-apple-darwin"
+      sha256 "01465103346d4edc84420ffeadc6f34aa31331922b7df2297b192994619365cb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.5/keylight-x86_64-unknown-linux-gnu"
-      sha256 "25ae37c6356e32af7bc76abec1dd930d5fe8f7169a0d699784f9f94db72812d9"
+      url "https://github.com/keylight-dev/keylight-cli/releases/download/v0.2.6/keylight-x86_64-unknown-linux-gnu"
+      sha256 "8f7f126b8d0ea933a11aac9542a75781402c079bb6d732da1b12fece81d0bce7"
     end
 
     on_arm do
-      url "https://static.crates.io/crates/keylight-cli/keylight-cli-0.2.5.crate"
-      sha256 "4c7a8568f049b7fabb7bb56627688c61c1ff2f45f8b9db760c0a50a9c2263fb3"
+      url "https://static.crates.io/crates/keylight-cli/keylight-cli-0.2.6.crate"
+      sha256 "acf66d2d5066a5d6f8678924557c82eb5ce7b1e95be3cf1d7a41eb5706e456ae"
       depends_on "rust" => :build
     end
   end
